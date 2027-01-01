@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CSS Selectors
+    <img src="STAR.jpeg" alt="Cute Star" class="star-pin"> </h1>
+
+    <p>CSS selectors are patterns used to select and style HTML elements. They allow you to apply styles to specific elements based on their attributes, relationships, or states. Here are some common types of CSS selectors:</p>
+    <ul>
+        <li><strong>Element Selector:</strong> Selects elements based on their tag name. 
+            <br>
+            <b>For example:</b> <code>p</code> selects all <code>&lt;p&gt;</code> elements.</li>
+            <br>
+        <li><strong>Class Selector:</strong> Selects elements based on their class attribute. 
+            <br>
+             <b>For example:</b> <code>.my-class</code> selects all elements with the class "my-class".</li>
+             <br>
+        <li><strong>Descendant Selector:</strong> Selects elements that are descendants of a specified element. 
+            <br>
+             <b>For example:</b> <code>div p</code> selects all <code>&lt;p&gt;</code> elements that are inside a <code>&lt;div&gt;</code>.</li>
+             <br>
+        <li><strong>Child Selector:</strong> Selects elements that are direct children of a specified element. 
+            <br>
+             <b>For example:</b> <code>div > p</code> selects all <code>&lt;p&gt;</code> elements that are direct children of a <code>&lt;div&gt;</code>.</li>
+             <br>
+        <li><strong>Adjacent Sibling Selector:</strong> Selects an element that is immediately preceded by a specified element. 
+            <br>
+             <b>For example:</b> <code>h1 + p</code> selects the first <code>&lt;p&gt;</code> element that comes immediately after an <code>&lt;h1&gt;</code>.</li>
+             <br>
+        <li><strong>General Sibling Selector:</strong> Selects all elements that are siblings of a specified element. 
+            <br>
+             <b>For example:</b> <code>h1 ~ p</code> selects all <code>&lt;p&gt;</code> elements that are siblings of an <code>&lt;h1&gt;</code>.</li>
+             <br>
+        <li><strong>Pseudo-class Selector:</strong> Selects elements based on their state or position. 
+            <br>
+             <b>For example:</b> <code>a:hover</code> selects all <code>&lt;a&gt;</code> elements when they are being hovered over by the mouse.</li>
+             <br>
+        <li><strong>Pseudo-element Selector:</strong> Selects and styles a part of an element. 
+            <br>
+             <b>For example:</b> <code>p::first-line</code> selects and styles the first line of all <code>&lt;p&gt;</code> elements.</li>
+             <br>   
+        <li><strong>ID Selector:</strong> Selects a single element based on its ID attribute. 
+            <br>
+             <b>For example:</b> <code>#my-id</code> selects the element with the ID "my-id".</li>
+                <br>
+        <li><strong>Attribute Selector:</strong> Selects elements based on their attributes. 
+            <br>
+             <b>For example:</b> <code>[type="text"]</code> selects all input elements with the type "text".</li>
+    </ul>
+    <br>
+    <b>These selectors can be combined and used in various ways to create complex and specific styling rules for your web pages.</b>
+    <p><b>For example:</b> you can combine selectors to target specific elements within a certain context. Here are a few examples:</p>
+    <ul>
+        <li><strong>Combining Class and Element Selectors:</strong> <code>div.my-class</code> selects all <code>&lt;div&gt;</code> elements with the class "my-class".</li>
+        <li><strong>Combining Descendant and Class Selectors:</strong> <code>div .my-class</code> selects all elements with the class "my-class" that are descendants of a <code>&lt;div&gt;</code>.</li>
+        <li><strong>Combining Child and Pseudo-class Selectors:</strong> <code>ul > li:first-child</code> selects the first <code>&lt;li&gt;</code> element that is a direct child of a <code>&lt;ul&gt;</code>.</li>
+        <li><strong>Combining Attribute and Pseudo-class Selectors:</strong> <code>input[type="text"]:focus</code> selects all <code>&lt;input&gt;</code> elements with the type "text" that are currently focused.</li>
+    </ul>
+    <br>
+    <p><i>By using these selectors effectively, you can create precise and targeted styles for your web pages, enhancing the user experience and visual appeal of your website.</i></p>
+    <br>        
+    <b>Remember to always test your CSS selectors in different browsers to ensure compatibility and consistent styling across various platforms.</b>
+    <br>
+    <p><b>For more information on CSS selectors, you can refer to the official documentation provided by the World Wide Web Consortium (W3C) or explore online tutorials and resources that cover CSS in depth.👽</b></p> 
+
+</body>
+</html>
